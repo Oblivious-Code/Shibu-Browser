@@ -4,7 +4,7 @@
 
 FetchShibu Browser is a clean, lightweight web search start page inspired by **DuckDuckGo**, designed to give you fast, privacy-focused searching alongside live typography controls.
 
-🔗 **Live Demo:** [oblivious-code.github.io/Shibu-Browser](https://github.io)
+🔗 **Live Demo:** [Shibu-Browser](https://oblivious-code.github.io/Shibu-Browser/)
 
 ---
 
