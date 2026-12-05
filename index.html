@@ -82,7 +82,30 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="FetchShibu">
   <link rel="apple-touch-icon" href="App.png">
-</head>
+<script>
+  window.addEventListener('load', () => {
+    const img = new Image();
+    img.src = '/icon.png'; // Make sure this matches your exact PNG path
+    img.onload = () => {
+      const canvas = document.createElement('canvas');
+      canvas.width = 512;
+      canvas.height = 512;
+      const ctx = canvas.getContext('2d');
+
+      // Paints a solid white background so iOS doesn't make it black
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, 512, 512);
+
+      // Draws your Shiba logo on top with a tiny bit of breathing room
+      ctx.drawImage(img, 24, 24, 464, 464);
+
+      // Replaces the apple-touch-icon with the solid-background version
+      const appleIcon = document.querySelector('link[rel="apple-touch-icon"]');
+      if (appleIcon) appleIcon.href = canvas.toDataURL('image/png');
+    };
+  });
+</script>
+  </head>
 
 <body>
   <nav class="top-nav">
