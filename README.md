@@ -1,4 +1,4 @@
-##Shibu-Browser 🐕 FetchShibu Browser#
+# Shibu-Browser 🐕 FetchShibu Browser
 
 **Private search, less tracking — with built-in font customization.**
 
