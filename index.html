@@ -253,8 +253,8 @@
       mode = m;
       searchMode.classList.toggle("active", m === "search");
       aiMode.classList.toggle("active", m === "ai");
-      input.placeholder = m === "ai" ? "Ask anything..." : "Search the web";
-      hint.textContent = m === "ai" ? "Ask AI in Shibu AI." : "Private chat, less tracking.";
+      input.placeholder = m === "ai" ? "Ask anything..." : "Bark through the web";
+      hint.textContent = m === "ai" ? "Ask Shibu AI." : "Private chat, No tracking, More barking.";
       input.focus();
     }
     searchMode.onclick = () => setMode("search");
