@@ -1,0 +1,10 @@
+.site-header {
+  display: flex;
+  align-items: center; /* Vertically centers the logo and text */
+  gap: 12px;           /* Adds space between the logo and text */
+}
+
+.logo {
+  height: 40px;        /* Adjust height to match your text size */
+  width: auto;
+}

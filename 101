@@ -1,0 +1,17 @@
+<
+<!-- {
+  "name": "FetchShibu Browser",
+  "short_name": "FetchShibu",
+  "icons": [
+    {
+      "src": "App.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "App.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
